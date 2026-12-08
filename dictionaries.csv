@@ -237,3 +237,29 @@ transfers;235;Внутренний перевод (МСП_ЛП);
 transfers;236;Внутренний перевод (СКЛ);
 transfers;237;ЕСС;
 transfers;238;Нет;
+transfers;239;Внутренний перевод (ЛЛО);
+transfers;240;Внутренний перевод (ГЦЖС_ЛП);
+operators;241;dyomina_nv_n2;Дёмина Н. В.
+operators;242;volkova_nn_n2;Волкова Н. Н.
+operators;242;nasedkina_vs_n2;Наседкина В. С.
+operators;244;lavrova_ls_n2;Лаврова Л. С.
+operators;245;udalkina_em_n2;Удалкина Е. М.
+operators;246;egorov_ie_n2;Егоров И. Е.
+operators;247;kondrateva_tg_n2;Кондратьева Т. Г.
+operators;248;nikiforova_ev_n2;Никифорова Е. В.
+operators;249;nikitina_mv_n2;Никитина М. В.
+operators;250;barkanova_uv_n2;Барканова Ю. В.
+operators;251;korotun_ea_n2;Коротун Е. А.
+operators;252;magomedova_mm_n2;Магомедова М. М.
+operators;253;melnikova_ia_n2;Мельникова И. А.
+operators;254;garbar_nf_n2;Гарбар Н. Ф.
+operators;255;denisov_ua_n2;Денисов Ю. А.
+operators;256;dianova_tv_n2;Дианова Т. В.
+operators;257;vorobeva_ea_n2;Воробьева Е. А.
+operators;258;petrova_ev_n2;Петрова Е. В.
+operators;259;krasnova_ta_n2;Краснова Т. А.
+operators;260;lebedeva_mv_n2;Лебедева М. В.
+districts;261;Кленовское;ТиНАО
+districts;262;Михайлово-Ярцевское;ТиНАО
+districts;263;Киевский;ТиНАО
+districts;264;Роговское;ТиНАО
