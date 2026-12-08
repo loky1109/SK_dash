@@ -1,0 +1,239 @@
+﻿dict;id;name;extra
+districts;1;Академический;ЮЗАО
+districts;2;Алексеевский;СВАО
+districts;3;Алтуфьевский;СВАО
+districts;4;Арбат;ЦАО
+districts;5;Аэропорт;САО
+districts;6;Бабушкинский;СВАО
+districts;7;Басманный;ЦАО
+districts;8;Беговой;САО
+districts;9;Бескудниковский;САО
+districts;10;Бибирево;СВАО
+districts;11;Бирюлево Восточное;ЮАО
+districts;12;Бирюлево Западное;ЮАО
+districts;13;Богородское;ВАО
+districts;14;Братеево;ЮАО
+districts;15;Бутырский;СВАО
+districts;16;Вешняки;ВАО
+districts;17;Внуково;ЗАО
+districts;18;Внуковское;ТиНАО
+districts;19;Войковский;САО
+districts;20;Вороновское;ТиНАО
+districts;21;Воскресенское;ТиНАО
+districts;22;Восточное Дегунино;САО
+districts;23;Восточное Измайлово;ВАО
+districts;24;Восточный;ВАО
+districts;25;Выхино-Жулебино;ЮВАО
+districts;26;Гагаринский;ЮЗАО
+districts;27;Головинский;САО
+districts;28;Гольяново;ВАО
+districts;29;Даниловский;ЮАО
+districts;30;Десёновское;ТиНАО
+districts;31;Дмитровский;САО
+districts;32;Донской;ЮАО
+districts;33;Дорогомилово;ЗАО
+districts;34;Замоскворечье;ЦАО
+districts;35;Западное Дегунино;САО
+districts;36;Зюзино;ЮЗАО
+districts;37;Зябликово;ЮАО
+districts;38;Ивановское;ВАО
+districts;39;Измайлово;ВАО
+districts;40;Капотня;ЮВАО
+districts;41;Кокошкино;ТиНАО
+districts;42;Коньково;ЮЗАО
+districts;43;Коптево;САО
+districts;44;Косино-Ухтомский;ВАО
+districts;45;Котловка;ЮЗАО
+districts;46;Краснопахорское;ТиНАО
+districts;47;Красносельский;ЦАО
+districts;48;Крылатское;ЗАО
+districts;49;Крюково;ЗелАО
+districts;50;Кузьминки;ЮВАО
+districts;51;Кунцево;ЗАО
+districts;52;Куркино;СЗАО
+districts;53;Левобережный;САО
+districts;54;Лефортово;ЮВАО
+districts;55;Лианозово;СВАО
+districts;56;Ломоносовский;ЮЗАО
+districts;57;Лосиноостровский;СВАО
+districts;58;Люблино;ЮВАО
+districts;59;Марушкинское;ТиНАО
+districts;60;Марфино;СВАО
+districts;61;Марьина роща;СВАО
+districts;62;Марьино;ЮВАО
+districts;63;Матушкино;ЗелАО
+districts;64;Метрогородок;ВАО
+districts;65;Мещанский;ЦАО
+districts;66;Митино;СЗАО
+districts;67;Можайский;ЗАО
+districts;68;Молжаниновский;САО
+districts;69;Москворечье-Сабурово;ЮАО
+districts;70;Московский;ТиНАО
+districts;71;Мосрентген;ТиНАО
+districts;72;Нагатино-Садовники;ЮАО
+districts;73;Нагатинский Затон;ЮАО
+districts;74;Нагорный;ЮАО
+districts;75;Не определено;Не определено
+districts;76;Некрасовка;ЮВАО
+districts;77;Нижегородский;ЮВАО
+districts;78;Новогиреево;ВАО
+districts;79;Новокосино;ВАО
+districts;80;Ново-Переделкино;ЗАО
+districts;81;Новофедоровское;ТиНАО
+districts;82;Обручевский;ЮЗАО
+districts;83;Орехово-Борисово Северное;ЮАО
+districts;84;Орехово-Борисово Южное;ЮАО
+districts;85;Останкинский;СВАО
+districts;86;Отрадное;СВАО
+districts;87;Очаково-Матвеевское;ЗАО
+districts;88;Первомайское;ТиНАО
+districts;89;Перово;ВАО
+districts;90;Печатники;ЮВАО
+districts;91;Покровское-Стрешнево;СЗАО
+districts;92;Преображенское;ВАО
+districts;93;Пресненский;ЦАО
+districts;94;Проспект Вернадского;ЗАО
+districts;95;Раменки;ЗАО
+districts;96;Ростокино;СВАО
+districts;97;Рязановское;ТиНАО
+districts;98;Рязанский;ЮВАО
+districts;99;Савёлки;ЗелАО
+districts;100;Савеловский;САО
+districts;101;Свиблово;СВАО
+districts;102;Северное Бутово;ЮЗАО
+districts;103;Северное Измайлово;ВАО
+districts;104;Северное Медведково;СВАО
+districts;105;Северное Тушино;СЗАО
+districts;106;Северный;СВАО
+districts;107;Силино;ЗелАО
+districts;108;Сокол;САО
+districts;109;Соколиная гора;ВАО
+districts;110;Сокольники;ВАО
+districts;111;Солнцево;ЗАО
+districts;112;Сосенское;ТиНАО
+districts;113;Старое Крюково;ЗелАО
+districts;114;Строгино;СЗАО
+districts;115;Таганский;ЦАО
+districts;116;Тверской;ЦАО
+districts;117;Текстильщики;ЮВАО
+districts;118;Теплый Стан;ЮЗАО
+districts;119;Тимирязевский;САО
+districts;120;Троицк;ТиНАО
+districts;121;Тропарево-Никулино;ЗАО
+districts;122;Филевский парк;ЗАО
+districts;123;Фили-Давыдково;ЗАО
+districts;124;Филимонковское;ТиНАО
+districts;125;Хамовники;ЦАО
+districts;126;Ховрино;САО
+districts;127;Хорошево-Мневники;СЗАО
+districts;128;Хорошевский;САО
+districts;129;Царицыно;ЮАО
+districts;130;Черёмушки;ЮЗАО
+districts;131;Чертаново Северное;ЮАО
+districts;132;Чертаново Центральное;ЮАО
+districts;133;Чертаново Южное;ЮАО
+districts;134;Щаповское;ТиНАО
+districts;135;Щербинка;ТиНАО
+districts;136;Щукино;СЗАО
+districts;137;Южное Бутово;ЮЗАО
+districts;138;Южное Медведково;СВАО
+districts;139;Южное Тушино;СЗАО
+districts;140;Южнопортовый;ЮВАО
+districts;141;Якиманка;ЦАО
+districts;142;Ярославский;СВАО
+districts;143;Ясенево;ЮЗАО
+lines;144;Лекарственное обеспечение;
+lines;145;Нецелевой звонок;
+lines;146;Семьи с детьми;
+lines;147;СКЛ;
+lines;148;Старшее поколение;
+lines;149;Субсидия;
+operators;150;alieva_ff_n2;Алиева Ф. Ф.
+operators;151;belova_np_n2;Белова Н. П.
+operators;152;bogdanova_nl_1_n2;Богданова Н. Л.
+operators;153;borisovskaya_ti_n2;Борисовская Т. И.
+operators;154;bushueva_ev_n2;Бушуева Е. В.
+operators;155;cherednik_ee1_n2;Чередник Е. Е.
+operators;156;chumichyova_nn_n2;Чумичёва Н. Н.
+operators;157;demidova_ln_n2;Демидова И. Н.
+operators;158;efimova_ea_n2;Ефимова Е. А.
+operators;159;epshtejn_eyu_n2;Эпштейн Е. Ю.
+operators;160;evplova_ta_n2;Евплова Т. А.
+operators;161;falaleeva_av_n2;Фалалеева А. В.
+operators;162;filonova_sm_n2;Филонова С. М.
+operators;163;golubeva_av_n2;Голубева А. В.
+operators;164;gorchakova_ss_n2;Горчакова С. С.
+operators;165;harkovskaja_eu_n2;Харьковская Е. У.
+operators;166;hohlova_ni_n2;Хохлова Н. И.
+operators;167;kazaryan_mv_n2;Казарьян М. В.
+operators;168;kobyljanskaja_au_n2;Кобылянская А. У.
+operators;169;koguttv_n2;Когут Т. В.
+operators;170;kolupaeva_sn_n2;Колупаева С. Н.
+operators;171;konopleva_ou_n2;Коноплёва О. У.
+operators;172;korzhova_un_n2;Коржова У. Н.
+operators;173;kostrova_tb_n2;Кострова Т. Б.
+operators;174;kozlova_ep_n2;Козлова Е. П.
+operators;175;krasnovskaya_ev_n2;Красновская Е. В.
+operators;176;Kruzhkova_ov_n2;Кружкова О. В.
+operators;177;kulikova_ng_n2;Куликова Н. Г.
+operators;178;kuzmicheva_tl_n2;Кузьмичева Т. Л.
+operators;179;kuzmina_ua_n2;Кузьмина У. А.
+operators;180;malashkina_na_n2;Малашкина Н. А.
+operators;181;markarjan_tg_n2;Маркарян Т. Г.
+operators;182;markova_ev_n2;Маркова Е. В.
+operators;183;mihajlova_ag_n2;Михайлова А. Г.
+operators;184;miheeva_gm_n2;Михеева Г. М.
+operators;185;naumova_vl_n2;Наумова В. Л.
+operators;186;nikulshina_ni_n2;Никульшина Н. И.
+operators;187;noskova_is_n2;Носкова И. С.
+operators;188;noskova_sv_n2;Носкова С. В.
+operators;189;novikova_oa_n2;Новикова О. А.
+operators;190;penova_af_n2;Пенова А. Ф.
+operators;191;petrakova_un_n2;Петракова У. Н.
+operators;192;plieva_ab_n2;Плиева А. Б.
+operators;193;pobukovskaja_io_n2;Побуковская И. О.
+operators;194;romanova_av_n2;Романова А. В.
+operators;195;ryichkal_ab_n2;Рычкаль А. Б.
+operators;196;safronova_vv_n2;Сафронова В. В.
+operators;197;samokhin_da_n2;Самохин Д. А.
+operators;198;savateeva_uv_n2;Саватеева У. В.
+operators;199;saveleva_on_n2;Савельева О. Н.
+operators;200;shaihaev_ti_n2;Шайхаев Т. И.
+operators;201;simonova_en_n2;Симонова Е. Н.
+operators;202;sipina_mv_n2;Сипина М. В.
+operators;203;smirnova_tv_n2;Смирнова Т. В.
+operators;204;soberova_zm_n2;Соберова З. М.
+operators;205;sorokina_mi_n2;Сорокина М. И.
+operators;206;stepanova_tyu_n2;Степанова Т. Ю.
+operators;207;strelkova_on_n2;Стрелкова О. Н.
+operators;208;stupishina_ka_n2;Ступишина К. А.
+operators;209;tolstyh_ti_n2;Толстых Т. И.
+operators;210;turina_mv_n2;Тюрина М. В.
+operators;211;udalkina_em_1_n2;Удалкина Е. М.
+operators;212;uljanova_oi_n2;Ульянова О. И.
+operators;213;utkina_ma_n2;Уткина М. А.
+operators;214;vasileva_sa_n2;Васильева С. А.
+operators;215;yakushkina_va_n2;Якушкина В. А.
+operators;216;zaripova_oi_n2;Жарипова О. И.
+operators;217;zemelkina_av_n2;Земелькина А. В.
+operators;218;zolotuhina_tn_n2;Золотухина Т. Н.
+projects;219;ГЦЖС;
+projects;220;ГЦЖС_ЛП;
+projects;221;ЛЛО;
+projects;222;МСП (Семьи с детьми);
+projects;223;МСП (Старшее поколение);
+projects;224;МСП_ЛП;
+projects;225;СКЛ;
+results;226;Короткий, потерян в очереди;
+results;227;Потерян в очереди;
+results;228;Принят;
+session_flags;229;Внутренний перевод;
+session_flags;230;ДТСЗН;
+session_flags;231;Робот;
+transfers;232;IVR;
+transfers;233;Внутренний перевод (ГЦЖС);
+transfers;234;Внутренний перевод (МСП);
+transfers;235;Внутренний перевод (МСП_ЛП);
+transfers;236;Внутренний перевод (СКЛ);
+transfers;237;ЕСС;
+transfers;238;Нет;
