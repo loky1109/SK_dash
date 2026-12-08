@@ -46,12 +46,12 @@ DICT_URL_DEFAULT = ""  # заполнить после создания репо
 RAW_NAME_RE = re.compile(r"^(incoming|accepted)_(\d{4}-\d{2}-\d{2})\.csv$")
 
 INCOMING_COLUMNS = {
-    "call_id": "BIGINT", "session_id": "VARCHAR", "project_id": "INTEGER",
+    "call_id": "VARCHAR", "session_id": "VARCHAR", "project_id": "INTEGER",
     "session_flag_id": "INTEGER", "call_start": "TIMESTAMP", "result_id": "INTEGER",
     "talk_sec": "INTEGER", "queue_sec": "INTEGER", "transfer_id": "INTEGER",
 }
 ACCEPTED_COLUMNS = {
-    "call_id": "BIGINT", "session_id": "VARCHAR", "project_id": "INTEGER",
+    "call_id": "VARCHAR", "session_id": "VARCHAR", "project_id": "INTEGER",
     "session_flag_id": "INTEGER", "call_start": "TIMESTAMP", "operator_id": "INTEGER",
     "talk_sec": "INTEGER", "queue_sec": "INTEGER", "transfer_id": "INTEGER",
     "acw_sec": "INTEGER", "district_id": "INTEGER", "line_id": "INTEGER",
