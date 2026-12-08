@@ -1,0 +1,29 @@
+name: Обновление данных
+
+on:
+  schedule:
+    - cron: '0 4 * * *'   # 07:00 по Москве; GitHub может задержать запуск
+  workflow_dispatch:      # кнопка ручного запуска
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Зависимости
+        run: pip install "duckdb>=1.1" "huggingface_hub>=0.25"
+
+      - name: Пайплайн
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET: loky1109/SK_data
+          DICT_URL: https://raw.githubusercontent.com/loky1109/SK_dash/main/dictionaries.csv
+        run: python pipeline/build.py
